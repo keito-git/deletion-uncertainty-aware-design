@@ -1,0 +1,2 @@
+   round 1: violated 525, active 525, |B| 2
+{"nset": 1, "d": 0, "observers": 190, "far_pairs": 13995, "deletion_sets": 1, "elements": 13995, "pre_s": 9.6, "cover_s": 0.0, "rounds": 2, "scanned": 27990, "used": 525, "used_frac": 0.03751339764201501, "size": 2, "peak_mb": 119, "dense_matrix_gb": 0.0, "B": [118, 2]}

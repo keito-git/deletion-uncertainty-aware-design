@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 .DS_Store
 data/
+t4_out/pre4.npz

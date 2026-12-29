@@ -28,6 +28,7 @@ Run every script from this folder, for example `python3 a_decomp.py`. Scripts th
 | `m_overlap.py` | Overlap of separating backgrounds under the fixed and coupled models |
 | `t1_baselines.py` | Random and information-gain greedy baselines at 10 and 15 backgrounds (Table III) |
 | `t2_infogreedy_budget.py`, `t3_infogreedy_budget_16_19.py` | Budget the information-gain greedy design needs for a full certificate |
+| `t4_revision.py` | Revision experiments: cost of the lazy cover (`cost`), 2x2 ablation and failure decomposition (`ablation`), failures against the budget and information-gain checks (`curve_part`, `random_chunk`), random tie-breaking (`ties`); outputs in `t4_out/` |
 | `figures/` | Figure scripts |
 
 Saved designs (`*.npy`) are included so that the counting scripts can run without redoing the designs.

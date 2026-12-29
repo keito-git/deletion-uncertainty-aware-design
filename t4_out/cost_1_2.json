@@ -1,0 +1,45 @@
+{
+ "nset": 1,
+ "d": 2,
+ "observers": 190,
+ "far_pairs": 13995,
+ "deletion_sets": 2557,
+ "elements": 35785215,
+ "pre_s": 9.6,
+ "cover_s": 2.6,
+ "rounds": 3,
+ "scanned": 107355645,
+ "used": 200001,
+ "used_frac": 0.00558892827666398,
+ "size": 6,
+ "peak_mb": 400,
+ "dense_matrix_gb": 10.8,
+ "round_log": [
+  {
+   "violated": 1436287,
+   "sampled": 200000,
+   "added": 4,
+   "scan_s": 0.11015081405639648
+  },
+  {
+   "violated": 1,
+   "sampled": 1,
+   "added": 1,
+   "scan_s": 0.5663647651672363
+  },
+  {
+   "violated": 0,
+   "sampled": 0,
+   "added": 0,
+   "scan_s": 0.5883989334106445
+  }
+ ],
+ "B": [
+  118,
+  2,
+  214,
+  247,
+  154,
+  10
+ ]
+}
