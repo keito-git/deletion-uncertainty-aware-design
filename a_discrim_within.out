@@ -1,0 +1,4 @@
+fixed UVS: n=10 within-band Spearman rho -0.12 p 0.737
+fixed VS: n=10 within-band Spearman rho 0.77 p 0.009
+coupled UVS: n=10 within-band Spearman rho -0.22 p 0.533
+coupled VS: n=10 within-band Spearman rho -0.05 p 0.894

@@ -1,0 +1,4 @@
+failing (all VS-VS): n=471 median |S_A| 46 |S_C| 90 ratio med 1.93 | retention mean 0.55 median 0.55 | Jaccard mean 0.23
+VS-VS kept: n=2157 median |S_A| 71 |S_C| 131 ratio med 1.79 | retention mean 0.68 median 0.71 | Jaccard mean 0.33
+VS-VS all: n=2628 median |S_A| 65 |S_C| 122 ratio med 1.83 | retention mean 0.65 median 0.68 | Jaccard mean 0.31
+UVS-UVS all: n=2346 median |S_A| 117 |S_C| 119 ratio med 1.01 | retention mean 0.94 median 0.95 | Jaccard mean 0.88

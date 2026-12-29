@@ -1,0 +1,12 @@
+eps=3.0: top-3 genus winners for 760 observers x 323 backgrounds (56s)
+223920 far pairs (55980 same-phi, 167940 cross-phi), 2557 deletion sets
+info-greedy (4 settings) 20: failing far pairs 0 of 223920
+info-greedy (4 settings) 25: failing far pairs 0 of 223920
+info-greedy (4 settings) 30: failing far pairs 0 of 223920
+info-greedy (4 settings) 35: failing far pairs 0 of 223920
+info-greedy (4 settings) 40: failing far pairs 0 of 223920
+info-greedy (fixed only) 20: failing far pairs 0 of 223920
+info-greedy (fixed only) 25: failing far pairs 0 of 223920
+info-greedy (fixed only) 30: failing far pairs 0 of 223920
+info-greedy (fixed only) 35: failing far pairs 0 of 223920
+info-greedy (fixed only) 40: failing far pairs 0 of 223920

@@ -1,0 +1,10 @@
+eps=3.0: top-3 genus winners for 760 observers x 323 backgrounds (50s)
+223920 far pairs (55980 same-phi, 167940 cross-phi), 2557 deletion sets
+uncertainty-aware (ours) 10: failing far pairs 0 of 223920
+info-greedy (4 settings) 10: failing far pairs 83 of 223920; backgrounds [118, 287, 133, 61, 288, 124, 179, 121, 13, 276]
+info-greedy (fixed only) 10: failing far pairs 1052 of 223920; backgrounds [118, 133, 2, 154, 61, 180, 18, 13, 188, 286]
+info-greedy (4 settings) 15: failing far pairs 15 of 223920; backgrounds [118, 287, 133, 61, 288, 124, 179, 121, 13, 276, 184, 222, 98, 286, 18]
+info-greedy (fixed only) 15: failing far pairs 13 of 223920; backgrounds [118, 133, 2, 154, 61, 180, 18, 13, 188, 286, 249, 121, 186, 275, 128]
+random-10: failing far pairs median 7266, mean 8787, min 1089, zero in 0.0% of 50 draws (of 223920)
+random-15: failing far pairs median 3220, mean 3459, min 368, zero in 0.0% of 50 draws (of 223920)
+random-20: failing far pairs median 1171, mean 1521, min 163, zero in 0.0% of 50 draws (of 223920)
